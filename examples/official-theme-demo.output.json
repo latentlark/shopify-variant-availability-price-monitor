@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "label": "dawn-demo-thelma-sandal-black-35",
+      "labels": [
+        "dawn-demo-thelma-sandal-black-35"
+      ],
+      "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+      "sourceUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal.js",
+      "productHandle": "thelma-sandal",
+      "productId": "6920720777305",
+      "variantId": "39576998346841",
+      "variantTitle": "Black / 35",
+      "availability": "out_of_stock",
+      "previousAvailability": null,
+      "event": "initial_observation",
+      "changes": [
+        "initial"
+      ],
+      "priceMinor": 38500,
+      "previousPriceMinor": null,
+      "priceStatus": "integer",
+      "priceComparison": "not_comparable",
+      "compareAtPriceMinor": null,
+      "currency": null,
+      "currencyStatus": "unknown",
+      "currencySource": null,
+      "previousCurrency": null,
+      "countryEmulation": false,
+      "quantity": null,
+      "source": "shopify_ajax_product",
+      "httpStatus": 200,
+      "reason": null,
+      "checkedAt": "2026-11-09T18:11:53.242Z",
+      "baselineObservedAt": null,
+      "baselinePreserved": false,
+      "baselineWrite": "appended",
+      "consecutiveMissingChecks": 0,
+      "removalConfirmed": false,
+      "coverage": "selected_variants_only",
+      "variantCoverage": "complete",
+      "returnedVariantCount": 42,
+      "variantCap": 250,
+      "ruleVersion": "1.1.0",
+      "stateScope": "task:live-smoke",
+      "charged": false,
+      "chargeEvent": "successful-product-check",
+      "chargeReason": "not_on_platform",
+      "chargeScope": "availability_only",
+      "requestsUsed": 2,
+      "requestLimit": 12,
+      "limitations": [
+        "currency_unknown",
+        "currency_endpoint_disallowed_by_robots"
+      ]
+    }
+  ],
+  "summary": {
+    "ruleVersion": "1.1.0",
+    "fatal": false,
+    "message": null,
+    "stateScope": "task:live-smoke",
+    "statePersistent": true,
+    "baselineWrite": "appended",
+    "productsConsidered": 1,
+    "productsCharged": 0,
+    "variantRows": 1,
+    "duplicatesCollapsed": 0,
+    "eventCounts": {
+      "initial_observation": 1
+    },
+    "availabilityCounts": {
+      "out_of_stock": 1
+    },
+    "requestsUsed": 2,
+    "requestLimit": 12,
+    "limits": {
+      "maxProducts": 5,
+      "maxVariants": 20,
+      "maxRequests": 12,
+      "timeoutSeconds": 60,
+      "hardMaxProducts": 5,
+      "hardMaxVariants": 20,
+      "hardMaxRequests": 12,
+      "hardTimeoutSeconds": 60,
+      "memoryMbytes": 256,
+      "maxVariantsInProductResponse": 250,
+      "rateLimitPerHostMs": 1000,
+      "maxRetriesPerFetch": 1,
+      "maxRedirectsPerFetch": 3,
+      "maxRetryAfterMs": 10000
+    },
+    "countryEmulation": false,
+    "proxyUsed": false,
+    "notificationsSent": false,
+    "chargeEvent": "successful-product-check",
+    "proposedEventPriceUsd": 0.005,
+    "priceMeasured": false,
+    "billingDefinition": {
+      "successMeans": "availability_classification",
+      "confirmedPriceCheck": false,
+      "currencyUnknownIsNotAPriceCheck": true
+    },
+    "snapshot": {
+      "schemaVersion": 1,
+      "ruleVersion": "1.1.0",
+      "recordType": "run_snapshot",
+      "status": "complete",
+      "scope": "task:live-smoke",
+      "runId": "live-smoke-demo-1-1-0",
+      "startedAt": "2026-11-09T18:11:52.106Z",
+      "completedAt": "2026-11-09T18:11:53.243Z",
+      "variants": {
+        "https://theme-dawn-demo.myshopify.com||thelma-sandal|39576998346841": {
+          "kind": "definitive",
+          "absenceStep": 0,
+          "availability": "out_of_stock",
+          "observedAvailable": false,
+          "priceMinor": 38500,
+          "priceStatus": "integer",
+          "currency": null,
+          "currencyStatus": "unknown",
+          "observedAt": "2026-11-09T18:11:53.242Z",
+          "productId": "6920720777305",
+          "variantTitle": "Black / 35",
+          "variantKey": "https://theme-dawn-demo.myshopify.com||thelma-sandal|39576998346841"
+        }
+      }
+    },
+    "charges": [
+      {
+        "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+        "charged": false,
+        "chargeReason": "not_on_platform",
+        "chargeEvent": "successful-product-check"
+      }
+    ],
+    "limitations": [
+      "no_country_emulation",
+      "quantity_always_null",
+      "price_integer_unconverted",
+      "no_proxy",
+      "no_browser",
+      "currency_endpoint_disallowed_by_robots"
+    ],
+    "startedAt": "2026-11-09T18:11:52.106Z",
+    "finishedAt": "2026-11-09T18:11:53.244Z",
+    "quantity": null
+  }
+}

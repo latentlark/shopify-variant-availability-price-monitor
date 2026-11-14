@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Variant evidence summary",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Counts, charge attempts, request usage, and limitations. This is not a bill and not a measured platform cost.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "rows": {
+      "type": "string",
+      "title": "Variant rows",
+      "description": "One dataset row per selected variant, including unchanged and failed checks.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "shopify-variant-availability-price-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only Apify Actor that records public Shopify Ajax availability and price evidence for explicitly selected variants.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test",
+    "smoke:live": "node scripts/live-smoke.js"
+  },
+  "dependencies": {
+    "apify": "3.7.2"
+  },
+  "overrides": {
+    "basic-ftp": "6.2.6"
+  }
+}

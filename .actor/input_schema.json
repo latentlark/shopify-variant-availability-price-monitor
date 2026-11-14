@@ -1,0 +1,104 @@
+{
+  "title": "Shopify variant watchlist",
+  "description": "Explicit public product URLs and selected variant IDs. Hard maximums are 5 unique products, 20 variants, 12 HTTP requests, and 60 seconds. Those maximums cannot be raised.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "watchlist": {
+      "title": "Selected variants",
+      "type": "array",
+      "description": "Each item is one public Shopify product URL plus the variant ID to watch. Duplicate product and variant pairs are collapsed. The prefill is a real product on Shopify's public Dawn theme demo, checked with the documented Ajax product endpoint.",
+      "minItems": 1,
+      "maxItems": 20,
+      "editor": "schemaBased",
+      "prefill": [
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+          "variantId": "39576998346841",
+          "label": "dawn-demo-thelma-sandal-black-35"
+        }
+      ],
+      "items": {
+        "type": "object",
+        "required": ["productUrl", "variantId"],
+        "properties": {
+          "productUrl": {
+            "title": "Product URL",
+            "type": "string",
+            "description": "HTTPS product URL. The Actor requests only /{locale}/products/{handle}.js on that host.",
+            "editor": "textfield",
+            "example": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal"
+          },
+          "variantId": {
+            "title": "Variant ID",
+            "type": "string",
+            "description": "Numeric Shopify variant ID. A variant query on the product URL is ignored.",
+            "editor": "textfield",
+            "pattern": "^[1-9][0-9]{0,24}$",
+            "example": "39576998346841"
+          },
+          "label": {
+            "title": "Label",
+            "type": "string",
+            "description": "Optional name for matching this row to an ad or campaign. It is not sent to Shopify.",
+            "editor": "textfield",
+            "maxLength": 120
+          },
+          "locale": {
+            "title": "Locale path",
+            "type": "string",
+            "description": "Optional locale prefix such as en or en-ca. This does not emulate a shopper's country. Currency is reported only when the response actually contains it, otherwise unknown.",
+            "editor": "textfield",
+            "pattern": "^[a-z]{2}(-[a-z]{2})?$"
+          }
+        }
+      }
+    },
+    "previousSnapshot": {
+      "title": "Previous completed snapshot",
+      "type": "object",
+      "description": "Optional immutable snapshot copied from an earlier run's OUTPUT.snapshot. Records from a different scope are ignored. This is an explicit baseline, not a shared lock.",
+      "editor": "json"
+    },
+    "stateScope": {
+      "title": "State scope",
+      "type": "string",
+      "description": "Optional persistence name for a local or non-task run. An Apify task ID always wins so two tasks cannot be pointed at each other.",
+      "editor": "textfield",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "maxProducts": {
+      "title": "Product cap",
+      "type": "integer",
+      "description": "Optional cap of 5 or less. Larger values are rejected.",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 5
+    },
+    "maxVariants": {
+      "title": "Variant cap",
+      "type": "integer",
+      "description": "Optional cap of 20 or less. Larger values are rejected.",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 20
+    },
+    "maxRequests": {
+      "title": "Request cap",
+      "type": "integer",
+      "description": "Counts robots, product, currency, redirects, and the single retry. Cannot exceed 12.",
+      "minimum": 1,
+      "maximum": 12,
+      "default": 12
+    },
+    "timeoutSeconds": {
+      "title": "Timeout seconds",
+      "type": "integer",
+      "description": "Wall-clock budget for this run. Cannot exceed 60.",
+      "minimum": 5,
+      "maximum": 60,
+      "default": 60
+    }
+  },
+  "required": ["watchlist"]
+}

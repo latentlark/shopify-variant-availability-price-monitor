@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-variant-availability-price-monitor",
+  "title": "Shopify Variant Availability & Price Evidence Monitor",
+  "description": "Read-only check of explicitly selected Shopify variants. Reports public storefront availability and integer price evidence, and keeps blocked, failed, truncated, and unknown results separate from sold out.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "environmentVariables": {
+    "NODE_OPTIONS": "--max-old-space-size=192"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

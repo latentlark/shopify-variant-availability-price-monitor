@@ -1,0 +1,1145 @@
+{
+  "label": "LIVE_SOURCE_SMOKE",
+  "notAPlatformRun": true,
+  "apifyCalled": false,
+  "cartEndpointCalled": false,
+  "startedAt": "2026-11-08T16:59:33.900Z",
+  "finishedAt": "2026-11-08T17:00:11.407Z",
+  "command": "node scripts/live-smoke.js",
+  "endpoint": "GET https://{host}/products/{handle}.js",
+  "documentation": "https://shopify.dev/docs/api/ajax/reference/product",
+  "requestCap": 48,
+  "requestsSent": 41,
+  "requestsRecorded": 41,
+  "stores": [
+    {
+      "host": "theme-dawn-demo.myshopify.com",
+      "role": "Shopify Dawn theme demonstration storefront",
+      "robotsStatus": 200,
+      "productJsonAllowed": true,
+      "cartJsAllowed": false,
+      "productsAttempted": 10,
+      "productsClassified": 10,
+      "products": [
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "thelma-sandal",
+          "productId": "6920720777305",
+          "variantCount": 42,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39576998346841",
+            "title": "Black / 35",
+            "available": false,
+            "priceMinor": 38500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/pleated-heel-mule",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "pleated-heel-mule",
+          "productId": "6920721104985",
+          "variantCount": 35,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39576999985241",
+            "title": "Beige / 35",
+            "available": true,
+            "priceMinor": 49500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/pleated-heel-boot",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "pleated-heel-boot",
+          "productId": "6920721301593",
+          "variantCount": 14,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577001295961",
+            "title": "Earth / 35",
+            "available": true,
+            "priceMinor": 58500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/otti-summer-boot",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "otti-summer-boot",
+          "productId": "6920721498201",
+          "variantCount": 21,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577001885785",
+            "title": "Black / 35",
+            "available": true,
+            "priceMinor": 47900
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/otti-combat-boot",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "otti-combat-boot",
+          "productId": "6920721727577",
+          "variantCount": 20,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577002737753",
+            "title": "Milky / 35",
+            "available": true,
+            "priceMinor": 59500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/louise-slide-sandal",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "louise-slide-sandal",
+          "productId": "6920722055257",
+          "variantCount": 21,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577003753561",
+            "title": "Buttermilk / 35",
+            "available": false,
+            "priceMinor": 39500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/hobo-xs-latte",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "hobo-xs-latte",
+          "productId": "6920722284633",
+          "variantCount": 3,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577004703833",
+            "title": "Latte",
+            "available": true,
+            "priceMinor": 19500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/hobo-m-latte",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "hobo-m-latte",
+          "productId": "6920723628121",
+          "variantCount": 3,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577007030361",
+            "title": "Latte",
+            "available": true,
+            "priceMinor": 42000
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/hobo-l-latte",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "hobo-l-latte",
+          "productId": "6920724578393",
+          "variantCount": 3,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577007816793",
+            "title": "Latte",
+            "available": true,
+            "priceMinor": 61500
+          }
+        },
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/business-bag-tan",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "business-bag-tan",
+          "productId": "6920725594201",
+          "variantCount": 3,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "39577010405465",
+            "title": "Black and grey",
+            "available": true,
+            "priceMinor": 54500
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "host": "theme-refresh-demo.myshopify.com",
+      "role": "Shopify Refresh theme demonstration storefront",
+      "robotsStatus": 200,
+      "productJsonAllowed": true,
+      "cartJsAllowed": false,
+      "productsAttempted": 10,
+      "productsClassified": 10,
+      "products": [
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/gift-card",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "gift-card",
+          "productId": "7671403675900",
+          "variantCount": 4,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961929470204",
+            "title": "$25.00",
+            "available": true,
+            "priceMinor": 2500
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/face-wash",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "face-wash",
+          "productId": "7671404003580",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961930092796",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1400
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/body-wash-travel-size",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "body-wash-travel-size",
+          "productId": "7671408034044",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961938776316",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 500
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/face-wash-travel-size",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "face-wash-travel-size",
+          "productId": "7671408427260",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961939562748",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 500
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/eye-stick-2-0",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "eye-stick-2-0",
+          "productId": "7671408820476",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961940054268",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1800
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/hair-gel",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "hair-gel",
+          "productId": "7671408984316",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961940218108",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1200
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/hair-styler",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "hair-styler",
+          "productId": "7671409180924",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961940414716",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1200
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/jumbo-shampoo",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "jumbo-shampoo",
+          "productId": "7671410163964",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961941692668",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 3600
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/hair-duo",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "hair-duo",
+          "productId": "7671410295036",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961941790972",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 2600
+          }
+        },
+        {
+          "productUrl": "https://theme-refresh-demo.myshopify.com/products/jumbo-kit",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "jumbo-kit",
+          "productId": "7671412883708",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "42961945886972",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 9800
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "host": "theme-sense-demo.myshopify.com",
+      "role": "Shopify Sense theme demonstration storefront",
+      "robotsStatus": 200,
+      "productJsonAllowed": true,
+      "cartJsAllowed": false,
+      "productsAttempted": 10,
+      "productsClassified": 10,
+      "products": [
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/shampoo-bar-colored-hair",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "shampoo-bar-colored-hair",
+          "productId": "6841961644240",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492601016528",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 2000
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/shampoo-bar-normal-hair-grapefruit",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "shampoo-bar-normal-hair-grapefruit",
+          "productId": "6841961709776",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492601082064",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1200
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/conditioner-bar-orange-eucalyptus",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "conditioner-bar-orange-eucalyptus",
+          "productId": "6841961808080",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492601180368",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1200
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/the-selfcare-nail-polish-collection",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "the-selfcare-nail-polish-collection",
+          "productId": "6841961840848",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492601213136",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 4000
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/the-festive-nail-polish-collection",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "the-festive-nail-polish-collection",
+          "productId": "6841961873616",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492601278672",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 4000
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/the-favorites-nail-polish-collection",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "the-favorites-nail-polish-collection",
+          "productId": "6841961906384",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492601311440",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 4000
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/nourishing-hand-balm-coconut-and-lavender",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "nourishing-hand-balm-coconut-and-lavender",
+          "productId": "6841962266832",
+          "variantCount": 6,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40582376227024",
+            "title": "Coconut",
+            "available": true,
+            "priceMinor": 2400
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/non-toxic-nail-polish-en-beau-fusil",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "non-toxic-nail-polish-en-beau-fusil",
+          "productId": "6841962856656",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492602786000",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1600
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/non-toxic-nail-polish-verdun-beach",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "non-toxic-nail-polish-verdun-beach",
+          "productId": "6841962922192",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492602982608",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1600
+          }
+        },
+        {
+          "productUrl": "https://theme-sense-demo.myshopify.com/products/non-toxic-nail-polish-atwater",
+          "httpStatus": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "classified": true,
+          "reason": null,
+          "handle": "non-toxic-nail-polish-atwater",
+          "productId": "6841962954960",
+          "variantCount": 1,
+          "variantCoverage": "complete",
+          "currencyInProductDocument": null,
+          "firstVariant": {
+            "id": "40492603015376",
+            "title": "Default Title",
+            "available": true,
+            "priceMinor": 1600
+          }
+        }
+      ],
+      "error": null
+    }
+  ],
+  "calls": [
+    {
+      "at": "2026-11-08T16:59:34.051Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/robots.txt",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "ms": 140
+    },
+    {
+      "at": "2026-11-08T16:59:35.031Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/sitemap.xml",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "ms": 119
+    },
+    {
+      "at": "2026-11-08T16:59:36.085Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/sitemap_products_1.xml",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "ms": 172
+    },
+    {
+      "at": "2026-11-08T16:59:37.092Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/thelma-sandal.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 178
+    },
+    {
+      "at": "2026-11-08T16:59:38.075Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/pleated-heel-mule.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 160
+    },
+    {
+      "at": "2026-11-08T16:59:39.020Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/pleated-heel-boot.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 104
+    },
+    {
+      "at": "2026-11-08T16:59:40.026Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/otti-summer-boot.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 108
+    },
+    {
+      "at": "2026-11-08T16:59:41.075Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/otti-combat-boot.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 156
+    },
+    {
+      "at": "2026-11-08T16:59:42.025Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/louise-slide-sandal.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 105
+    },
+    {
+      "at": "2026-11-08T16:59:43.042Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/hobo-xs-latte.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 121
+    },
+    {
+      "at": "2026-11-08T16:59:44.044Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/hobo-m-latte.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 122
+    },
+    {
+      "at": "2026-11-08T16:59:45.034Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/hobo-l-latte.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 111
+    },
+    {
+      "at": "2026-11-08T16:59:46.048Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/business-bag-tan.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 124
+    },
+    {
+      "at": "2026-11-08T16:59:46.208Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/robots.txt",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "ms": 139
+    },
+    {
+      "at": "2026-11-08T16:59:47.287Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/sitemap.xml",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "ms": 217
+    },
+    {
+      "at": "2026-11-08T16:59:48.263Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/sitemap_products_1.xml",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "ms": 192
+    },
+    {
+      "at": "2026-11-08T16:59:49.318Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/gift-card.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 247
+    },
+    {
+      "at": "2026-11-08T16:59:50.201Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/face-wash.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 129
+    },
+    {
+      "at": "2026-11-08T16:59:51.224Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/body-wash-travel-size.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 151
+    },
+    {
+      "at": "2026-11-08T16:59:52.215Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/face-wash-travel-size.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 141
+    },
+    {
+      "at": "2026-11-08T16:59:53.239Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/eye-stick-2-0.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 164
+    },
+    {
+      "at": "2026-11-08T16:59:54.177Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/hair-gel.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 100
+    },
+    {
+      "at": "2026-11-08T16:59:55.212Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/hair-styler.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 134
+    },
+    {
+      "at": "2026-11-08T16:59:56.178Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/jumbo-shampoo.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 99
+    },
+    {
+      "at": "2026-11-08T16:59:57.259Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/hair-duo.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 179
+    },
+    {
+      "at": "2026-11-08T16:59:58.188Z",
+      "host": "theme-refresh-demo.myshopify.com",
+      "path": "/products/jumbo-kit.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 107
+    },
+    {
+      "at": "2026-11-08T16:59:58.343Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/robots.txt",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "ms": 148
+    },
+    {
+      "at": "2026-11-08T16:59:59.314Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/sitemap.xml",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "ms": 118
+    },
+    {
+      "at": "2026-11-08T17:00:00.383Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/sitemap_products_1.xml",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "ms": 186
+    },
+    {
+      "at": "2026-11-08T17:00:01.401Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/shampoo-bar-colored-hair.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 203
+    },
+    {
+      "at": "2026-11-08T17:00:02.354Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/shampoo-bar-normal-hair-grapefruit.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 156
+    },
+    {
+      "at": "2026-11-08T17:00:03.313Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/conditioner-bar-orange-eucalyptus.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 115
+    },
+    {
+      "at": "2026-11-08T17:00:04.371Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/the-selfcare-nail-polish-collection.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 173
+    },
+    {
+      "at": "2026-11-08T17:00:05.316Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/the-festive-nail-polish-collection.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 117
+    },
+    {
+      "at": "2026-11-08T17:00:06.326Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/the-favorites-nail-polish-collection.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 127
+    },
+    {
+      "at": "2026-11-08T17:00:07.325Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/nourishing-hand-balm-coconut-and-lavender.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 125
+    },
+    {
+      "at": "2026-11-08T17:00:08.313Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/non-toxic-nail-polish-en-beau-fusil.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 113
+    },
+    {
+      "at": "2026-11-08T17:00:09.324Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/non-toxic-nail-polish-verdun-beach.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 122
+    },
+    {
+      "at": "2026-11-08T17:00:10.295Z",
+      "host": "theme-sense-demo.myshopify.com",
+      "path": "/products/non-toxic-nail-polish-atwater.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 92
+    },
+    {
+      "at": "2026-11-08T17:00:10.416Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/robots.txt",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "ms": 116
+    },
+    {
+      "at": "2026-11-08T17:00:11.405Z",
+      "host": "theme-dawn-demo.myshopify.com",
+      "path": "/products/thelma-sandal.js",
+      "pinnedAddress": "23.227.38.74",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "ms": 103
+    }
+  ],
+  "actorDemo": {
+    "input": {
+      "watchlist": [
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+          "variantId": "39576998346841",
+          "label": "dawn-demo-thelma-sandal-black-35"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "label": "dawn-demo-thelma-sandal-black-35",
+        "labels": [
+          "dawn-demo-thelma-sandal-black-35"
+        ],
+        "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+        "sourceUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal.js",
+        "productHandle": "thelma-sandal",
+        "productId": "6920720777305",
+        "variantId": "39576998346841",
+        "variantTitle": "Black / 35",
+        "availability": "out_of_stock",
+        "previousAvailability": null,
+        "event": "initial_observation",
+        "changes": [
+          "initial"
+        ],
+        "priceMinor": 38500,
+        "previousPriceMinor": null,
+        "priceStatus": "integer",
+        "priceComparison": "not_comparable",
+        "compareAtPriceMinor": null,
+        "currency": null,
+        "currencyStatus": "unknown",
+        "currencySource": null,
+        "previousCurrency": null,
+        "countryEmulation": false,
+        "quantity": null,
+        "source": "shopify_ajax_product",
+        "httpStatus": 200,
+        "reason": null,
+        "checkedAt": "2026-11-09T18:11:53.242Z",
+        "baselineObservedAt": null,
+        "baselinePreserved": false,
+        "baselineWrite": "appended",
+        "consecutiveMissingChecks": 0,
+        "removalConfirmed": false,
+        "coverage": "selected_variants_only",
+        "variantCoverage": "complete",
+        "returnedVariantCount": 42,
+        "variantCap": 250,
+        "ruleVersion": "1.1.0",
+        "stateScope": "task:live-smoke",
+        "charged": false,
+        "chargeEvent": "successful-product-check",
+        "chargeReason": "not_on_platform",
+        "chargeScope": "availability_only",
+        "requestsUsed": 2,
+        "requestLimit": 12,
+        "limitations": [
+          "currency_unknown",
+          "currency_endpoint_disallowed_by_robots"
+        ]
+      }
+    ],
+    "summary": {
+      "ruleVersion": "1.1.0",
+      "fatal": false,
+      "message": null,
+      "stateScope": "task:live-smoke",
+      "statePersistent": true,
+      "baselineWrite": "appended",
+      "productsConsidered": 1,
+      "productsCharged": 0,
+      "variantRows": 1,
+      "duplicatesCollapsed": 0,
+      "eventCounts": {
+        "initial_observation": 1
+      },
+      "availabilityCounts": {
+        "out_of_stock": 1
+      },
+      "requestsUsed": 2,
+      "requestLimit": 12,
+      "limits": {
+        "maxProducts": 5,
+        "maxVariants": 20,
+        "maxRequests": 12,
+        "timeoutSeconds": 60,
+        "hardMaxProducts": 5,
+        "hardMaxVariants": 20,
+        "hardMaxRequests": 12,
+        "hardTimeoutSeconds": 60,
+        "memoryMbytes": 256,
+        "maxVariantsInProductResponse": 250,
+        "rateLimitPerHostMs": 1000,
+        "maxRetriesPerFetch": 1,
+        "maxRedirectsPerFetch": 3,
+        "maxRetryAfterMs": 10000
+      },
+      "countryEmulation": false,
+      "proxyUsed": false,
+      "notificationsSent": false,
+      "chargeEvent": "successful-product-check",
+      "proposedEventPriceUsd": 0.005,
+      "priceMeasured": false,
+      "billingDefinition": {
+        "successMeans": "availability_classification",
+        "confirmedPriceCheck": false,
+        "currencyUnknownIsNotAPriceCheck": true
+      },
+      "snapshot": {
+        "schemaVersion": 1,
+        "ruleVersion": "1.1.0",
+        "recordType": "run_snapshot",
+        "status": "complete",
+        "scope": "task:live-smoke",
+        "runId": "live-smoke-demo-1-1-0",
+        "startedAt": "2026-11-09T18:11:52.106Z",
+        "completedAt": "2026-11-09T18:11:53.243Z",
+        "variants": {
+          "https://theme-dawn-demo.myshopify.com||thelma-sandal|39576998346841": {
+            "kind": "definitive",
+            "absenceStep": 0,
+            "availability": "out_of_stock",
+            "observedAvailable": false,
+            "priceMinor": 38500,
+            "priceStatus": "integer",
+            "currency": null,
+            "currencyStatus": "unknown",
+            "observedAt": "2026-11-09T18:11:53.242Z",
+            "productId": "6920720777305",
+            "variantTitle": "Black / 35",
+            "variantKey": "https://theme-dawn-demo.myshopify.com||thelma-sandal|39576998346841"
+          }
+        }
+      },
+      "charges": [
+        {
+          "productUrl": "https://theme-dawn-demo.myshopify.com/products/thelma-sandal",
+          "charged": false,
+          "chargeReason": "not_on_platform",
+          "chargeEvent": "successful-product-check"
+        }
+      ],
+      "limitations": [
+        "no_country_emulation",
+        "quantity_always_null",
+        "price_integer_unconverted",
+        "no_proxy",
+        "no_browser",
+        "currency_endpoint_disallowed_by_robots"
+      ],
+      "startedAt": "2026-11-09T18:11:52.106Z",
+      "finishedAt": "2026-11-09T18:11:53.244Z",
+      "quantity": null
+    },
+    "billing": "Local rerun under rule 1.1.0. Actor.charge was not called. chargeReason not_on_platform means this process is not the platform billing path. The classification is availability-only because currency is unknown.",
+    "refreshedAt": "2026-11-09T18:11:53.245Z",
+    "note": "One product was fetched again so the saved output matches rule 1.1.0. The 30-product probe above was not repeated."
+  },
+  "gate": {
+    "storesWithClassifiedProduct": 3,
+    "productsAttempted": 30,
+    "productsClassified": 30,
+    "classifiedRate": 1,
+    "targetStores": 3,
+    "targetProducts": 30,
+    "targetRate": 0.95,
+    "passed": true
+  },
+  "demoRefresh": {
+    "started": "2026-11-08T17:00:36.412Z",
+    "finished": "2026-11-08T17:00:37.558Z",
+    "requests": 2
+  },
+  "demoRefreshRule111": {
+    "started": "2026-11-09T18:11:52.102Z",
+    "finished": "2026-11-09T18:11:53.245Z",
+    "requests": 2
+  }
+}
