@@ -6,6 +6,9 @@ Check whether **specific Shopify variants** (a size, a color) are **in stock or 
 
 *Built and maintained by LatentLark.* Want the rows in a spreadsheet? Send every run to Google Sheets with [Google Sheets Export & Import (No OAuth)](https://apify.com/latentlark/sheets-export).
 
+## Related LatentLark Actors
+Watching a brand's Shopify variants? [Creator Commerce Competitor Finder (ShopMy & LTK)](https://apify.com/latentlark/creator-commerce-competitor-finder) shows which creators and influencers promote that brand on ShopMy and LTK (LIKEtoKNOW.it), with affiliate product links, clicks and public social links.
+
 ## Quick start (first run in under a minute)
 1. Click **Try for free** (or **Start** in Console). The form is prefilled with a real product on Shopify's public **Dawn theme demo store**: the *Thelma sandal*, variant `39576998346841` (`Black / 35`).
 2. Click **Start**. The run takes a few seconds and gives you **1 row** in the **Output** tab, for **$0.005**.
@@ -162,6 +165,6 @@ No. `available: false` means the storefront isn't selling that variant right now
 
 ## More LatentLark Actors
 - [Google Ads Transparency & LinkedIn Ad Library Scraper](https://apify.com/latentlark/competitor-ads-monitor): see a competitor's paid ads next to the variants they are selling.
-- [Creator Commerce Competitor Finder — LTK & ShopMy](https://apify.com/latentlark/creator-commerce-competitor-finder): find which creators promote a brand's products.
+- [Creator Commerce Competitor Finder: ShopMy & LTK](https://apify.com/latentlark/creator-commerce-competitor-finder): find which creators promote a brand's products.
 - [Google Trends Compare: Unlimited Keywords, One Scale](https://apify.com/latentlark/google-trends-compare): check demand for a product category over time.
 - [Google Sheets Export & Import (No OAuth)](https://apify.com/latentlark/sheets-export): send every run's rows to a Google Sheet.
