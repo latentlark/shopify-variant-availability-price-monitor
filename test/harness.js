@@ -107,6 +107,7 @@ export async function run(input, extra = {}) {
         resolve: extra.resolve ?? site.resolve,
         transport: extra.transport ?? site.transport,
         store,
+        deliverRows: extra.deliverRows,
         chargeFn: extra.chargeFn ?? (async (options) => {
             charges.push(options);
             return { chargedCount: 1, eventChargeLimitReached: false };

@@ -142,6 +142,22 @@ export function normalizeWatchlist(watchlist, limits) {
     };
 }
 
+// Read-only reconciliation; delayed dataset visibility must never cause a write replay.
+export async function verifyDatasetRows(rows, readRows, sleep) {
+    const identity = (r) => JSON.stringify([r.productUrl, r.variantId, r.event, r.availability,
+        r.previousAvailability, r.priceMinor, r.currency, r.charged, r.checkedAt]);
+    const expected = rows.map(identity);
+    for (const delay of [0, 250, 500, 1000, 2000, 4000]) {
+        if (delay) await sleep(delay);
+        const actual = await readRows(rows.length + 1);
+        if (Array.isArray(actual) && actual.length === expected.length && actual.every((r, i) => identity(r) === expected[i])) {
+            return;
+        }
+        if (Array.isArray(actual) && actual.length > expected.length) break;
+    }
+    throw new Error('Dataset rows could not be reconciled; snapshot not attempted. No write replay.');
+}
+
 export async function runMonitor(input, deps) {
     assertNoForbiddenFeatures(input);
     const limits = resolveLimits(input ?? {});
@@ -309,6 +325,13 @@ export async function runMonitor(input, deps) {
         completedAt,
         variants: Object.fromEntries(records),
     });
+    // Production passes a delivery callback. Do not consume a change event
+    // in the baseline until the corresponding dataset rows are delivered.
+    for (const row of rows) {
+        row.requestsUsed = budget.used;
+        row.requestLimit = limits.maxRequests;
+    }
+    if (deps.deliverRows) await deps.deliverRows(rows);
     let baselineWrite = 'not_written';
     if (deps.store?.set) {
         const appended = await appendSnapshot(deps.store, snapshot);
@@ -335,6 +358,7 @@ export async function runMonitor(input, deps) {
             return set;
         }, new Set()).size,
         variantRows: rows.length,
+        datasetRowsDelivered: deps.deliverRows ? rows.length : null,
         duplicatesCollapsed: watch.duplicatesCollapsed,
         eventCounts: countBy(rows, 'event'),
         availabilityCounts: countBy(rows, 'availability'),

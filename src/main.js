@@ -2,11 +2,17 @@ import { Actor } from 'apify';
 import { assertChargeEventConfigured } from './billing_config.js';
 import { CHARGE_EVENT, RULE_VERSION, SNAPSHOT_PREFIX } from './constants.js';
 import { FatalInputError } from './errors.js';
-import { runMonitor } from './monitor.js';
+import { runMonitor, verifyDatasetRows } from './monitor.js';
 import { createRealResolver, createRealTransport } from './net.js';
 
 await Actor.init();
 let exitCode = 0;
+let confirmedCharges = 0;
+let chargeOutcomeUncertain = false;
+let datasetRowsDelivered = 0;
+let datasetWritesAcknowledged = 0;
+let deliveryState = 'not_started';
+let baselineWrite = 'not_attempted';
 try {
     let pricing = null;
     try {
@@ -19,21 +25,41 @@ try {
     assertChargeEventConfigured(pricing);
     const input = (await Actor.getInput()) ?? {};
     const store = await openSnapshotStore();
+    const dataset = await Actor.openDataset();
+    const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+    const readRows = async (limit) => (await dataset.getData({offset: 0, limit, clean: false})).items;
+    if ((await readRows(1)).length) throw new Error('Run dataset already contains rows; refusing to replay delivery.');
     const result = await runMonitor(input, {
         env: process.env,
         now: () => Date.now(),
-        sleep: (ms) => new Promise((resolve) => {
-            setTimeout(resolve, ms);
-        }),
+        sleep,
         resolve: createRealResolver(),
         transport: createRealTransport(),
         store,
         chargeFn: async ({ eventName, count }) => {
-            const charged = await Actor.charge({ eventName, count });
-            return {
-                chargedCount: charged?.chargedCount ?? 0,
-                eventChargeLimitReached: Boolean(charged?.eventChargeLimitReached),
-            };
+            try {
+                const charged = await Actor.charge({ eventName, count });
+                confirmedCharges += charged?.chargedCount ?? 0;
+                return {
+                    chargedCount: charged?.chargedCount ?? 0,
+                    eventChargeLimitReached: Boolean(charged?.eventChargeLimitReached),
+                };
+            } catch (error) {
+                chargeOutcomeUncertain = true;
+                throw error;
+            }
+        },
+        deliverRows: async (rows) => {
+            deliveryState = 'in_progress';
+            // No application-level retry: a rejected write may already exist.
+            for (const row of rows) {
+                await Actor.pushData(row);
+                datasetWritesAcknowledged++;
+            }
+            await verifyDatasetRows(rows, readRows, sleep);
+            datasetRowsDelivered = rows.length;
+            deliveryState = 'confirmed';
+            baselineWrite = 'unknown'; // snapshot is attempted only after this callback
         },
         log: {
             info: (message) => {
@@ -45,9 +71,7 @@ try {
         },
         runId: process.env.APIFY_ACTOR_RUN_ID || `local-${process.pid}`,
     });
-    for (const row of result.rows) {
-        await Actor.pushData(row);
-    }
+    baselineWrite = result.summary.baselineWrite;
     await Actor.setValue('OUTPUT', result.summary);
 } catch (error) {
     exitCode = 1;
@@ -60,8 +84,13 @@ try {
             configurationError: fatal,
             message,
             details: fatal ? error.details ?? null : null,
-            charged: false,
-            productsCharged: 0,
+            charged: confirmedCharges > 0,
+            productsCharged: confirmedCharges,
+            chargeOutcomeUncertain,
+            datasetRowsDelivered,
+            datasetWritesAcknowledged,
+            deliveryState: deliveryState === 'in_progress' ? 'uncertain' : deliveryState,
+            baselineWrite,
             ruleVersion: RULE_VERSION,
             chargeEvent: CHARGE_EVENT,
             countryEmulation: false,
