@@ -112,11 +112,11 @@ The *Black / 35* variant really is sold out on that demo store, while other vari
 | `quantity` | Always `null`. This Actor does not report unit counts. |
 | `httpStatus`, `reason`, `sourceUrl` | Where the evidence came from, and why a check failed |
 | `variantCoverage`, `returnedVariantCount` | Whether the product JSON listed all of the product's variants (Shopify lists at most 250) |
-| `baselinePreserved`, `baselineWrite` | Whether an error left the earlier good result untouched, and whether this run's snapshot was saved |
+| `baselinePreserved`, `baselineWrite` | Whether the earlier good result was preserved; dataset rows show `pending` because the snapshot is written only after delivery |
 | `charged`, `chargeReason`, `chargeScope` | Whether this product was billed, and why or why not |
 | `label`, `labels`, `checkedAt`, `limitations` | Your label, the check time, and any caveats |
 
-**Key-value store `OUTPUT`:** a run summary with counts per availability and event, requests used, the caps applied, the charges made, and `snapshot`, which you can pass as `previousSnapshot` next time.
+**Key-value store `OUTPUT`:** a run summary with counts per availability and event, requests used, caps, charges, reconciled dataset row count, final `baselineWrite`, and `snapshot` for `previousSnapshot` next time. If delivery fails, the new snapshot is not attempted. The next run can report the same changes again, and an ambiguous write may already have delivered a row. Check the dataset and charges before retrying. Failed runs report acknowledged writes, reconciled delivery, confirmed charges and uncertainty separately; they may still have incurred charges. The Actor does not replay a failed dataset write at the application level.
 
 ## Limits
 | Cap | Maximum |
